@@ -23,11 +23,7 @@ regardless of the interface language.
 
 ## Installation in Firefox (140 or later)
 
-- **Quick test (temporary)**: open `about:debugging#/runtime/this-firefox`, click **Load Temporary
-  Add-on…** and select the `.zip` (or `manifest.json`). It is removed when Firefox closes.
-- **Permanent install**: Firefox only installs Mozilla-signed extensions. Submit it on
-  https://addons.mozilla.org/developers/ as **unlisted** (self-distribution; signing is automatic and
-  free), or run `npx web-ext sign --channel=unlisted` with your AMO API keys, then open the signed `.xpi`.
+- **Permanent install**: https://addons.mozilla.org/fr/firefox/addon/ner_surligneur/
 - Shortcut: Alt+Shift+E (change it in `about:addons` → gear → **Manage Extension Shortcuts**).
 
 ## Usage
