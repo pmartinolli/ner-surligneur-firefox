@@ -24,25 +24,7 @@ copiez le dossier `_locales/en` sous le code de la langue (ex. `_locales/es`) et
 
 ## Installation dans Firefox (140 ou plus récent)
 
-**Essai rapide (temporaire)** — l'extension disparaît à la fermeture de Firefox :
-
-1. Ouvrez `about:debugging#/runtime/this-firefox`.
-2. Cliquez **Charger un module complémentaire temporaire…**.
-3. Choisissez le fichier `.zip` tel quel (ou le fichier `manifest.json` du dossier décompressé).
-
-**Installation permanente** — Firefox n'accepte que les extensions signées par Mozilla :
-
-1. Créez un compte sur https://addons.mozilla.org/developers/ et choisissez **Soumettre un nouveau module**.
-2. Optez pour la distribution **« Sur votre propre site » (non listée)** : la signature est automatique,
-   gratuite, en général en quelques minutes, et l'extension n'est pas publiée sur le catalogue.
-   (En ligne de commande : `npx web-ext sign --channel=unlisted` avec vos clés d'API AMO.)
-3. Téléchargez le fichier `.xpi` signé et glissez-le dans une fenêtre Firefox.
-
-Alternative sans signature : Firefox Developer Edition, Nightly ou ESR, avec
-`xpinstall.signatures.required` à `false` dans `about:config`.
-
-L'identifiant de l'extension (`ner-surligneur@bib.umontreal.ca` dans `manifest.json`) peut être modifié
-avant la première soumission ; il doit ensuite rester le même pour les mises à jour.
+Installation permanente : https://addons.mozilla.org/fr/firefox/addon/ner_surligneur/
 
 **Raccourci clavier** : Alt+Maj+E. Pour le changer : `about:addons` → roue dentée →
 **Gérer les raccourcis d'extensions**.
