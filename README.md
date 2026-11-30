@@ -48,3 +48,7 @@ schema.org data. All word lists are in `src/data.js`.
 
 Permissions: `activeTab`, `scripting`, `storage` only — the extension acts only on the tab where you
 trigger it.
+
+## License
+
+GPL-3.0-or-later. Author: Pascal Martinolli (specifications); code generated with Claude.
