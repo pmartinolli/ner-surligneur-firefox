@@ -75,3 +75,8 @@ souvent manqués. Utilisez le menu de correction du panneau avant l'export.
 
 Firefox interdit l'action des extensions sur les pages `about:`, sur addons.mozilla.org et sur les
 pages de lecture (mode lecture, PDF intégré).
+
+
+## License
+
+GPL-3.0-or-later. Auteur: Pascal Martinolli (spécifications); code généré avec Claude.
